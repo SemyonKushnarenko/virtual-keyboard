@@ -1,2 +1,5 @@
+*/
+
+!/dist/
+config.bat
 node_modules
-dist
